@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+
+{% block main %}
+    <h2>Buy Shares</h2>
+    <form action="/buy" method="post">
+        <div class="mb-3">
+            <input class="form-control" name="symbol" placeholder="Symbol" required>
+        </div>
+        <div class="mb-3">
+            <input class="form-control" name="shares" placeholder="Shares" type="number" min="1" required>
+        </div>
+        <!-- دکمه submit اضافه کن -->
+        <button class="btn btn-primary" type="submit">Buy</button>
+    </form>
+{% endblock %}

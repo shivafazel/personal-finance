@@ -1,0 +1,30 @@
+<!-- templates/index.html -->
+
+{% extends "layout.html" %}
+
+{% block main %}
+    <h2>Your Portfolio</h2>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Symbol</th>
+                <th>Shares</th>
+                <th>Price</th>
+                <th>Value</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for holding in holdings %}
+                <tr>
+                    <td>{{ holding.symbol }}</td>
+                    <td>{{ holding.shares }}</td>
+                    <td>{{ holding.price | usd }}</td>
+                    <td>{{ holding.value | usd }}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <h3>Cash: {{ cash | usd }}</h3>
+    <h3>Total: {{ total | usd }}</h3>
+{% endblock %}

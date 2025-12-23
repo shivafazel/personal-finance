@@ -1,0 +1,20 @@
+sort1 uses: Bubble Sort
+
+How do you know?:
+reversed1000-> 0.244s
+sorted10000-> 0.041s
+
+
+
+sort2 uses: Merge Sort
+
+How do you know?:
+reversed1000-> 0.060s
+
+
+
+sort3 uses: Selection Sort
+
+How do you know?:
+reversed1000-> 0.139s
+sorted10000-> 0.144s

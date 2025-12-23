@@ -1,0 +1,4 @@
+Flask==2.2.3
+Flask-Session==0.4.0
+cs50==6.0.2
+werkzeug==2.1.2
